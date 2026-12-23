@@ -35,6 +35,15 @@ ucinać ewentualnych stacji 87,6–87,9 — do zmiany jedną stałą w kodzie).
 | D0 (GPIO16) | przycisk MUTE do GND + rezystor 10 kΩ między D0 a 3V3 |
 | 3V3 | VCC OLED i TEA5767 |
 | GND | GND OLED i TEA5767 |
+| GND | **BUS MODE modułu TEA5767 — koniecznie!** |
+
+> ⚠️ **Pin BUS MODE modułu TEA5767 musi być koniecznie połączony
+> z GND.** To przełącza moduł w tryb I2C. Bez tego połączenia tuner
+> nie odpowiada na magistrali I2C i radio nie zadziała.
+>
+> ⚠️ **The TEA5767 module's BUS MODE pin must be connected to GND.**
+> This selects I2C mode; without it the tuner does not respond on
+> the I2C bus and the radio will not work.
 
 D0 wymaga zewnętrznego rezystora podciągającego, bo GPIO16 nie ma
 wewnętrznego pull-upu. Bez niego przycisk MUTE może sam się przełączać.
@@ -148,3 +157,8 @@ Będzie ciszej, ale czysto. Docelowo potrzebny wzmacniacz:
 ## Autor i licencja
 
 Autor: FlyLokietek. Projekt na licencji MIT — patrz plik `LICENSE`.
+
+Oryginalny pinout małego modułu TEA5767 (nie przestawiać na schematach):
+lewa strona od góry SDA, SCL, BUS MODE, W/R, VCC; prawa strona od
+góry ANT, MPXO, L OUT, R OUT, GND. **BUS MODE koniecznie do GND (tryb I2C)**,
+W/R i MPXO niepodłączone, VCC tylko 3,3 V przy D1 Mini.

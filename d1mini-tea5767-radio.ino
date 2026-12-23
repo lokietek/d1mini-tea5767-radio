@@ -19,6 +19,9 @@
                   rezystora 10k miedzy D0 a 3V3 (GPIO16 nie ma
                   wewnetrznego pull-upu)
     3V3 -> VCC OLED i TEA5767, GND -> GND obu modulow
+    UWAGA: pin BUS MODE modulu TEA5767 MUSI byc koniecznie
+    polaczony z GND - to wlacza tryb I2C, bez tego tuner
+    nie odpowiada i radio nie zadziala.
   Wi-Fi jest wylaczone w programie (mniej zaklocen dla FM).
 */
 
