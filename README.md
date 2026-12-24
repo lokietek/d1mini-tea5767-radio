@@ -156,7 +156,13 @@ Będzie ciszej, ale czysto. Docelowo potrzebny wzmacniacz:
 
 ## Autor i licencja
 
-Autor: FlyLokietek. Projekt na licencji MIT — patrz plik `LICENSE`.
+Autor: FlyLokietek. Kod powstał przy pomocy AI (Muse); testy na
+sprzęcie i decyzje projektowe: FlyLokietek. Projekt na licencji MIT —
+patrz plik `LICENSE`.
+
+Author: FlyLokietek. The code was created with the help of AI (Muse);
+hardware testing and project decisions: FlyLokietek. MIT license —
+see the `LICENSE` file.
 
 Oryginalny pinout małego modułu TEA5767 (nie przestawiać na schematach):
 lewa strona od góry SDA, SCL, BUS MODE, W/R, VCC; prawa strona od

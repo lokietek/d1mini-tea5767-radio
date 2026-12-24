@@ -1,5 +1,7 @@
 /*
   Radio FM: D1 Mini (ESP8266) + TEA5767 + OLED SSD1306 I2C + 4 przyciski
+  Kod powstal przy pomocy AI (Muse); testy na sprzecie
+  i decyzje projektowe: FlyLokietek.
   Wersja testowa v0.2 (23.12.2026)
   v0.2: dlugie nacisniecie MUTE przelacza MONO/STEREO (test
   przesterowania), ekran odswiezany tylko przy zmianie stanu
